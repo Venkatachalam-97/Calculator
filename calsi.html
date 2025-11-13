@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./calsi.css">
+</head>
+<body>
+    
+     <form action="" class="form_group">
+        <div class="each_form">
+            <input type="text" id="input_field">
+        </div>
+        <div class="each_form">
+            <button type="button" onclick="access('%')">%</button>
+            <button type="button" onclick="clearAll()">C</button>
+            <button type="button" onclick="clearOneByOne()">Del</button>
+            <button type="button" onclick="access('+')">+</button>
+            
+        </div>
+        <div class="each_form">
+             <button type="button" onclick="access('9')">9</button>
+             <button type="button" onclick="access('8')">8</button>
+             <button type="button" onclick="access('7')">7</button>
+             <button type="button" onclick="access('/')">/</button>
+            
+        </div>
+        <div class="each_form">
+               <button type="button" onclick="access('6')">6</button>
+               <button type="button" onclick="access('5')">5</button>
+               <button type="button" onclick="access('4')">4</button>
+               <button type="button" onclick="access('*')">*</button>
+        </div>
+        <div class="each_form">
+               <button type="button" onclick="access('3')">3</button>
+               <button type="button" onclick="access('2')">2</button>
+               <button type="button" onclick="access('1')">1</button>
+               <button type="button" onclick="access('-')">-</button>
+        </div>
+        <div class="each_form">
+                <button type="button" onclick="access('00')">00</button>
+                <button type="button" onclick="access('0')">0</button>
+                <button type="button" onclick="access('.')">.</button>
+                <button id="evaluate" type="button" onclick="ArithmeticOperation()">=</button>
+        </div>
+        
+     </form>
+    <script src="./calsi.js"></script>
+</body>
+</html>
